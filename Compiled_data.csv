@@ -1,0 +1,245 @@
+Type,Sample,Provenance,pH,Cond (µS/cm),Ca (μmol/L),Mg (μmol/L),Na (μmol/L),K (μmol/L),SiO2 (μmol/L),SO4 (μmol/L),Cl (μmol/L),HCO3 (μmol/L),B (μmol/L),Li (μmol/L),Calcite SI,Town
+TS,AGS,"Bénard et al., (2020, 2023)",6.50,1746,6750,3490,1650,100,1280,4110,30,14520,0.800,1.200,0.29,Salazie
+TS,BACH,"Bénard et al., (2020, 2023)",7.20,1252,2590,2970,4460,160,1130,160,90,15620,4.090,2.640,0.66,Salazie
+TS,BB,"Bénard et al., (2020, 2023)",6.70,1636,4050,3360,5730,100,1860,2170,330,15460,10.670,1.110,0.33,Cilaos
+TS,BB6,"Bénard et al., (2020, 2023)",6.50,1332,2410,3150,4350,70,1320,360,100,13520,2.800,0.000,-0.12,Cilaos
+TS,BB7,"Bénard et al., (2020, 2023)",6.90,652,1120,840,2850,30,800,1160,100,4510,1.400,0.000,-0.42,Cilaos
+TS,BBLEU1,"Bénard et al., (2020, 2023)",7.70,524,910,630,2770,30,460,90,50,6130,1.700,0.000,0.4,Cilaos
+TS,BC,"Bénard et al., (2020, 2023)",6.50,3270,4190,13760,7780,430,1950,300,110,44190,17.600,28.590,0.46,Saint Benoît
+TS,BE,"Bénard et al., (2020, 2023)",6.30,1222,2890,3200,1870,130,1690,70,100,13200,2.000,1.200,-0.25,Cilaos
+TS,BR1,"Bénard et al., (2020, 2023)",7.00,1364,3400,1700,6800,100,1600,100,100,16100,n/a,n/a,0.57,Cilaos
+TS,BR10,"Bénard et al., (2020, 2023)",6.20,950,2100,1800,1500,0,1300,100,100,10300,n/a,n/a,-0.57,Cilaos
+TS,BR11,"Bénard et al., (2020, 2023)",7.60,896,2200,1700,2000,100,1400,100,100,9900,n/a,n/a,0.83,Cilaos
+TS,BR12,"Bénard et al., (2020, 2023)",6.50,1403,1780,1440,10600,260,2000,1800,450,13000,146.440,24.400,-0.25,Cilaos
+TS,BR13,"Bénard et al., (2020, 2023)",7.70,461,900,1100,1000,0,700,100,100,4600,138.850,25.640,0.29,Cilaos
+TS,BR14,"Bénard et al., (2020, 2023)",6.50,1593,2290,2280,10820,300,2310,760,890,18450,60.900,13.630,-0.03,Cilaos
+TS,BR15,"Bénard et al., (2020, 2023)",7.00,1100,1900,2300,2400,200,1100,200,100,11500,n/a,n/a,0.23,Cilaos
+TS,BR16,"Bénard et al., (2020, 2023)",6.60,2820,2640,2540,20590,880,2230,440,3780,26810,1297.450,119.800,0.24,Cilaos
+TS,BR17,"Bénard et al., (2020, 2023)",6.50,1262,2100,1400,8600,300,1300,1200,1200,12400,n/a,n/a,-0.2,Cilaos
+TS,BR18,"Bénard et al., (2020, 2023)",8.20,656,1300,900,3000,100,400,1000,100,6000,n/a,n/a,1.01,Cilaos
+TS,BR2,"Bénard et al., (2020, 2023)",8.10,1162,2300,1300,5400,100,700,1700,100,9100,n/a,n/a,1.29,Cilaos
+TS,BR21,"Bénard et al., (2020, 2023)",6.20,1256,1640,580,9800,100,560,500,360,12980,13.400,4.700,-0.58,Cilaos
+TS,BR27,"Bénard et al., (2020, 2023)",6.60,1095,1400,3400,5600,700,1000,500,100,15000,17.390,n/a,-0.2,Cilaos
+TS,BR3,"Bénard et al., (2020, 2023)",6.30,1000,3100,1300,2900,100,700,300,100,11900,n/a,n/a,-0.26,Cilaos
+TS,BR4,"Bénard et al., (2020, 2023)",6.70,1156,3300,1400,1400,100,600,200,100,10400,n/a,n/a,0.11,Cilaos
+TS,BR5,"Bénard et al., (2020, 2023)",7.10,1022,2600,1100,4800,100,1000,200,100,11500,n/a,n/a,0.45,Cilaos
+TS,BR6,"Bénard et al., (2020, 2023)",6.20,1062,3110,980,2820,100,870,470,100,9530,3.600,0.900,-0.44,Cilaos
+TS,BR7,"Bénard et al., (2020, 2023)",6.30,930,3500,900,1700,100,900,700,100,8200,n/a,n/a,-0.35,Cilaos
+TS,BR8,"Bénard et al., (2020, 2023)",6.90,732,2300,1100,1200,100,1100,200,0,8000,n/a,n/a,0.08,Cilaos
+TS,BR9,"Bénard et al., (2020, 2023)",6.10,1076,2470,2480,2450,110,1570,200,80,12280,1.400,0.000,-0.54,Cilaos
+TS,DUP,"Bénard et al., (2020, 2023)",8.10,714,1390,1250,2780,80,960,390,60,7230,1.800,0.800,1.01,Salazie
+TS,EDN,"Bénard et al., (2020, 2023)",6.40,1855,3170,6170,3990,220,2340,120,50,23000,1.900,1.700,0.06,Salazie
+TS,FJ1,"Bénard et al., (2020, 2023)",6.80,1115,2300,1900,1500,100,900,100,100,9900,n/a,n/a,0.05,Cilaos
+TS,FJ2,"Bénard et al., (2020, 2023)",6.60,1356,3600,2600,3200,200,1500,100,100,14700,n/a,n/a,0.17,Cilaos
+TS,FJ3,"Bénard et al., (2020, 2023)",6.50,479,1100,1100,300,0,700,100,100,4800,n/a,n/a,-0.8,Cilaos
+TS,FSJ2,"Bénard et al., (2020, 2023)",7.10,864,2000,1250,2350,70,1360,70,80,8700,2.500,0.900,0.25,Salazie
+TS,G1,"Bénard et al., (2020, 2023)",6.90,1370,3500,1800,5000,200,1200,300,100,14400,n/a,n/a,0.45,Cilaos
+TS,G2,"Bénard et al., (2020, 2023)",6.90,1312,2800,2600,2700,100,1700,100,100,13800,n/a,n/a,0.35,Cilaos
+TS,G3,"Bénard et al., (2020, 2023)",6.40,1356,3220,3340,2480,120,1900,100,80,15790,2.800,0.000,-0.05,Cilaos
+TS,G4,"Bénard et al., (2020, 2023)",6.20,1405,3100,2400,3700,200,1800,100,100,13700,n/a,n/a,-0.31,Cilaos
+TS,GDS,"Bénard et al., (2020, 2023)",7.00,1160,4110,2140,1300,90,600,2580,80,8730,1.320,0.590,0.43,Salazie
+TS,IMA,"Bénard et al., (2020, 2023)",6.70,1864,2300,2000,13700,300,1100,600,1000,20100,138.800,12.970,0.19,Salazie
+TS,IRN,"Bénard et al., (2020, 2023)",6.40,2481,3950,4160,15420,200,2400,1010,150,29660,10.270,1.400,0.23,Cilaos
+TS,MAN,"Bénard et al., (2020, 2023)",6.50,1510,3500,2950,4620,200,1770,90,100,19960,5.500,4.420,0.16,Salazie
+TS,MAN G,"Bénard et al., (2020, 2023)",7.90,1333,4000,3000,2700,100,1600,100,0,15800,4.600,2.160,1.5,Salazie
+TS,MANES,"Bénard et al., (2020, 2023)",6.20,2223,3700,3920,12850,200,2140,850,160,25820,9.070,1.010,-0.04,Cilaos
+TS,MANa,"Bénard et al., (2020, 2023)",6.20,274,420,510,610,140,650,30,50,2510,1.300,0.900,-1.75,Salazie
+TS,MANc,"Bénard et al., (2020, 2023)",5.90,687,1270,1500,1790,240,1120,60,60,7390,2.600,3.300,-1.18,Salazie
+TS,MF1,"Bénard et al., (2020, 2023)",9.40,483,100,0,3500,0,900,400,2200,300,n/a,n/a,-0.19,La Possession
+TS,MVP1,"Bénard et al., (2020, 2023)",7.90,476,1560,880,480,40,590,1290,110,2690,1.200,0.700,0.49,Salazie
+TS,OLIV1,"Bénard et al., (2020, 2023)",7.30,994,1400,1300,5700,100,700,500,1400,8200,152.500,3.170,0.29,Salazie
+TS,OLIV2,"Bénard et al., (2020, 2023)",6.10,4980,4100,4600,47000,500,800,3200,12900,42700,1992.000,5.910,0.05,Salazie
+TS,OLIVbis,"Bénard et al., (2020, 2023)",7.90,684,2110,1170,1670,60,400,1170,110,4310,1.000,0.000,0.79,Salazie
+TS,PC,"Bénard et al., (2020, 2023)",7.30,478,1200,1100,600,200,800,100,100,5000,n/a,n/a,0.04,Salazie
+TS,PEND,"Bénard et al., (2020, 2023)",7.10,618,890,980,2860,140,940,600,130,5410,2.500,0.000,-0.25,Cilaos
+TS,PISSA,"Bénard et al., (2020, 2023)",6.70,1190,4400,1400,3100,0,1300,1300,0,11600,6.800,0.430,0.26,Cilaos
+TS,RB1,"Bénard et al., (2020, 2023)",6.00,929,2300,1830,1210,190,1620,80,50,9440,2.600,2.700,-0.76,Salazie
+TS,RB2,"Bénard et al., (2020, 2023)",6.10,1030,3110,1940,1250,150,1530,100,50,11260,2.100,2.300,-0.48,Salazie
+TS,RBGR1,"Bénard et al., (2020, 2023)",6.60,1334,1780,4170,2860,30,1630,300,90,14100,1.100,0.000,-0.12,Cilaos
+TS,RBR3,"Bénard et al., (2020, 2023)",7.50,379,960,740,830,60,520,270,20,3900,0.000,1.100,0.06,Cilaos
+TS,RBR5,"Bénard et al., (2020, 2023)",7.80,634,1800,1340,1210,60,440,1690,50,4160,0.900,1.300,0.62,Cilaos
+TS,RBR8,"Bénard et al., (2020, 2023)",7.40,1145,4720,1760,970,60,280,4940,70,4610,0.000,0.900,0.62,Cilaos
+TS,RFOUQ,"Bénard et al., (2020, 2023)",6.80,1209,3500,2800,2750,50,1100,350,50,14050,0.000,0.000,0.34,Salazie
+TS,RM22,"Bénard et al., (2020, 2023)",7.40,660,1320,2140,640,100,1240,450,80,6740,1.700,2.200,0.29,Salazie
+TS,RR1,"Bénard et al., (2020, 2023)",6.20,1586,2290,1410,10300,300,1770,910,1470,14720,159.100,15.500,-0.41,Cilaos
+TS,TB,"Bénard et al., (2020, 2023)",6.60,1581,1820,870,9880,300,1000,640,780,13990,196.600,15.900,-0.12,Salazie
+TS,TBA,"Bénard et al., (2020, 2023)",6.60,1293,4070,2490,6830,160,1840,1510,100,16200,4.050,1.150,0.25,Salazie
+TS,TR,"Bénard et al., (2020, 2023)",7.10,1215,1670,2120,920,50,560,3810,90,1240,1.200,1.600,-0.59,Salazie
+TS,VERO,"Bénard et al., (2020, 2023)",6.10,1882,3170,3360,10500,150,1950,700,140,21850,5.530,0.880,-0.25,Cilaos
+TS,sRMAT,"Bénard et al., (2020, 2023)",7.90,716,1900,6000,3700,300,1200,500,100,17700,7.300,3.750,1.25,Salazie
+TS,sRMAT2,"Bénard et al., (2020, 2023)",7.10,1380,1900,1400,1900,100,500,100,100,8200,0.000,0.140,0.21,Salazie
+TS,sRMAT3,"Bénard et al., (2020, 2023)",7.40,1512,3500,2800,9600,200,1900,2800,300,15600,7.000,1.440,0.97,Salazie
+LAS,Run22_SLZ1,This study (field work in 2022),8.57,458,715,867,974,154,667,47,157,3278,n/a,0.139,0.89,Salazie
+LAS,Run22_SLZ2,This study (field work in 2022),8.79,339,873,713,572,53,806,32,116,2996,n/a,0.329,1.12,Salazie
+LAS,Run22_SLZ3,This study (field work in 2022),8.54,353,643,792,954,90,595,28,134,3101,n/a,0.219,0.8,Salazie
+LAS,Run22_SLZ4,This study (field work in 2022),8.75,311,574,650,796,76,621,23,97,2814,n/a,0.218,0.9,Salazie
+LAS,Run22_SLZ7,This study (field work in 2022),7.99,467,994,1155,973,69,551,52,90,4835,n/a,0.220,0.63,Salazie
+LAS,Run22_SLZ8,This study (field work in 2022),7.51,372,645,680,1383,121,513,42,113,3373,n/a,0.142,-0.15,Salazie
+LAS,Run22_SLZ9,This study (field work in 2022),8.67,321,733,692,662,53,734,38,130,2671,n/a,0.142,0.91,Salazie
+LAS,Run22_SLZ10,This study (field work in 2022),8.87,300,604,671,827,80,644,22,97,2628,n/a,0.227,1,Salazie
+LAS,Run22_GI8,This study (field work in 2022),8.11,428,1070,854,1074,13,591,38,86,3836,n/a,0.012,0.69,Salazie
+LAS,Run22_GI10,This study (field work in 2022),7.85,343,986,497,705,26,630,275,62,2811,n/a,0.012,0.28,Salazie
+LAS,Run22_GI12,This study (field work in 2022),9.44,317,31,1,3137,23,791,9,48,2800,n/a,0.006,0.17,Salazie
+LAS,REU15-5,This study (field work in 2015),n/a,n/a,197,107,1188,27,470,54,55,1293,n/a,0.013,n/a,Pluies
+LAS,REU15-6,This study (field work in 2015),n/a,n/a,266,242,1137,12,539,32,77,1544,n/a,0.003,n/a,Pluies
+LAS,Run22_RPL_seepage_02a,This study (field work in 2022),8.71,207,71,9,2008,9,483,60,66,1712,n/a,0.012,-0.19,Pluies
+LAS,CL,"Belle, (2014)",8.14,233,550,356,528,36,566,55.1,121,1738,0.490,n/a,0.14,Salazie
+LAS,EG,"Belle, (2014)",7.58,339,884,462,811,31,648,64.55,171,2861,0.450,n/a,-0.02,Salazie
+LAS,NR,"Belle, (2014)",7.36,162,409,265,335,19,539,49.75,45,1451,0.235,n/a,-0.82,Salazie
+LAS,NR2,"Belle, (2014)",7.82,195,491,344,404,18,520,26.15,53,1869,0.165,n/a,-0.19,Salazie
+LAS,NR3,"Belle, (2014)",7.87,341,910,671,646,25,618,19.65,51,3557,0.215,n/a,0.36,Salazie
+LAS,PDC,"Belle, (2014)",7.78,381,1060,729,589,35,726,44.85,72,3869,0.495,n/a,0.37,Salazie
+LAS,PG,"Belle, (2014)",7.33,340,898,629,563,42,704,60.5,101,3213,0.640,n/a,-0.21,Salazie
+LAS,S1GI,"Belle, (2014)",7.32,305,811,486,583,32,604,64.5,121,2689,0.440,n/a,-0.33,Salazie
+LAS,S1HB,"Belle, (2014)",8.05,412,609,971,1185,210,464,42.8,152,4049,2.020,n/a,0.42,Salazie
+LAS,S2HB,"Belle, (2014)",7.98,371,637,831,961,158,604,55.05,172,3549,1.670,n/a,0.32,Salazie
+LAS,TI,"Belle, (2014)",7.81,333,779,392,1124,16,609,62.55,186,2844,0.380,n/a,0.16,Salazie
+LAS,RA,"Belle, (2014)",6.50,342,598,763,935,115,662,41.7,101,3426,1.650,n/a,-1.18,Salazie
+LAS,MP,"Belle, (2014)",7.52,328,600,746,878,108,612,40.6,113,3180,1.530,n/a,-0.19,Salazie
+LAS,TI2 ,"Belle, (2014)",7.84,461,1213,950,826,23,577,46.9,85,4869,0.220,n/a,0.57,Salazie
+BS,Ravine Mère Canal,“Rivières des Pluies” critical zone observatory ,n/a,34,51,49,121,11,165,4.5,76,250,n/a,n/a,n/a,Pluies
+BS,Run22_SLZ16,This study (field work in 2022),8.72,94,200,155,248,48,541,2,35,899,n/a,0.050,0.01,Salazie
+BS,Run22_SLZ18,This study (field work in 2022),7.59,83,147,128,288,30,464,2,33,762,n/a,0.100,-1.28,Salazie
+BS,Run22_SLZ19,This study (field work in 2022),7.97,104,156,170,310,33,507,3,32,854,n/a,0.130,-0.83,Salazie
+BS,Run22_GI1,This study (field work in 2022),7.34,76,161,103,231,36,519,4,30,713,n/a,0.060,-1.52,Salazie
+BS,Run22_GI2,This study (field work in 2022),8.52,122,309,170,330,16,350,3,60,1138,n/a,0.010,0.1,Salazie
+BS,FE ,"Belle, (2014)",8.01,93,196,154,230,27,407,11.8,41,836,0.160,n/a,-0.71,Salazie
+BS,RB,"Belle, (2014)",8.12,75,153,111,200,40,497,10.8,30,697,0.135,n/a,-0.78,Salazie
+BS,SMP,"Belle, (2014)",7.26,63,105,79,224,35,371,5.1,45,566,0.185,n/a,-1.87,Salazie
+BS,14013,This study (office de l’eau),8.40,n/a,169,162,176,22,419,11,60,770,n/a,n/a,-0.42,Outside salazie
+BS,25802,This study (office de l’eau),7.90,53,137,92,257,25,384,10,39,685,n/a,n/a,-1.05,Outside salazie
+BS,25806,This study (office de l’eau),8.00,45,151,85,205,33,496,14,46,636,n/a,n/a,-0.94,Outside salazie
+BS,41007,This study (office de l’eau),8.10,56,145,100,197,32,409,12,51,618,n/a,n/a,-0.87,Outside salazie
+BS,41014,This study (office de l’eau),n/a,64,105,112,181,47,506,12,31,636,n/a,n/a,n/a,Outside salazie
+BS,41019,This study (office de l’eau),8.00,58,149,93,163,27,331,13,33,609,n/a,n/a,-0.96,Outside salazie
+BS,46005,This study (office de l’eau),8.10,81,105,149,275,73,752,20,122,672,n/a,n/a,-0.97,Outside salazie
+BS,46091,This study (office de l’eau),8.10,88,100,126,430,84,727,31,50,822,n/a,n/a,-0.91,Outside salazie
+Main river,13093,This study (office de l’eau),8.80,172,338,240,672,31,331,23,75,1374,n/a,n/a,0.46,Mafate
+Main river,14015,This study (office de l’eau),8.20,105,220,242,203,18,391,16,89,1022,n/a,n/a,-0.39,St denis
+Main river,21103,This study (office de l’eau),8.50,109,200,155,442,20,362,13,72,956,n/a,n/a,-0.17,Pluies
+Main river,22071,This study (office de l’eau),8.30,172,359,279,475,37,375,49,87,1502,n/a,n/a,0.06,Salazie
+Main river,22078,This study (office de l’eau),8.40,224,480,362,651,49,429,75,77,2006,n/a,n/a,0.39,Salazie
+Main river,27054,This study (office de l’eau),8.00,69,129,132,186,25,320,16,58,653,n/a,n/a,-0.99,Marsouins
+Main river,28019,This study (office de l’eau),8.10,104,167,238,273,48,307,18,90,982,n/a,n/a,-0.62,Est
+Main river,34077,This study (office de l’eau),8.80,322,612,410,1395,60,436,374,90,2190,n/a,n/a,0.88,Cilaos
+Main river,34079,This study (office de l’eau),8.80,293,586,387,1204,46,440,270,115,2123,n/a,n/a,0.85,Cilaos
+Main river,46050,This study (office de l’eau),7.90,82,105,130,358,67,538,27,63,731,n/a,n/a,-1.13,Langevin
+Main river,46090,This study (office de l’eau),8.10,81,105,129,358,66,526,26,64,734,n/a,n/a,-0.93,Langevin
+Main river,46102,This study (office de l’eau),7.90,99,191,175,286,61,489,23,86,908,n/a,n/a,-0.79,Remparts
+Tributary,Run22_SLZ5,This study (field work in 2022),8.64,437,718,944,1459,164,561,49,150,4081,n/a,0.180,1.03,Salazie
+Tributary,Run22_SLZ6,This study (field work in 2022),8.84,347,684,680,1183,91,585,42,73,3227,n/a,0.340,1.1,Salazie
+Tributary,Run22_SLZ11,This study (field work in 2022),8.71,300,542,649,736,132,642,35,99,2579,n/a,0.150,0.81,Salazie
+Tributary,Run22_SLZ12,This study (field work in 2022),8.89,371,778,800,1059,83,578,33,38,3526,n/a,0.330,1.22,Salazie
+Tributary,Run22_SLZ13,This study (field work in 2022),8.70,384,184,158,3508,54,515,84,78,3644,n/a,0.020,0.48,Salazie
+Tributary,Run22_SLZ14,This study (field work in 2022),8.60,432,925,901,1123,91,591,45,74,4204,n/a,0.310,1.11,Salazie
+Tributary,Run22_SLZ15,This study (field work in 2022),7.94,231,398,455,652,120,761,16,84,2228,n/a,0.190,-0.09,Salazie
+Tributary,Run22_SLZ17,This study (field work in 2022),7.59,184,308,309,423,39,545,13,64,1452,n/a,0.090,-0.71,Salazie
+Tributary,Run22_GI4,This study (field work in 2022),8.64,99,235,135,298,21,483,3,42,1082,n/a,0.020,0.07,Salazie
+Tributary,Run22_GI5,This study (field work in 2022),9.65,193,631,211,392,4,548,43,38,1729,n/a,0.010,1.37,Salazie
+Tributary,Run22_GI6,This study (field work in 2022),7.27,107,244,150,264,37,489,7,59,965,n/a,0.100,-1.29,Salazie
+Tributary,Run22_GI7,This study (field work in 2022),6.69,171,446,278,364,24,597,33,46,1532,n/a,0.050,-1.43,Salazie
+Tributary,Run22_GI9,This study (field work in 2022),8.55,300,653,440,1063,68,510,130,53,2328,n/a,0.120,0.71,Salazie
+Tributary,Run22_GI11,This study (field work in 2022),8.71,242,563,252,921,31,570,72,81,1899,n/a,0.050,0.71,Salazie
+Tributary,Run22_RPL_seepage_01,This study (field work in 2022),7.61,100,211,181,267,24,533,3,46,934,n/a,0.030,-1.03,Pluies
+Tributary,Run22_RPL_seepage_03,This study (field work in 2022),8.09,101,222,180,262,24,516,3,48,933,n/a,0.020,-0.53,Pluies
+Tributary,Run22_RPL_seepage_04,This study (field work in 2022),8.52,104,212,186,265,23,510,3,48,918,n/a,0.020,-0.15,Pluies
+Tributary,Run22_RPL_seepage_05,This study (field work in 2022),8.46,102,208,176,264,23,512,3,46,935,n/a,0.020,-0.2,Pluies
+Tributary,Run22_RPL_river_01,This study (field work in 2022),8.57,95,201,161,273,24,512,3,42,830,n/a,0.010,-0.16,Pluies
+Tributary,Run22_RPL_river_02,This study (field work in 2022),8.17,127,252,182,447,20,502,6,55,1156,n/a,0.010,-0.31,Pluies
+Tributary,Run22_RPL_stream_01,This study (field work in 2022),9.23,212,302,270,1120,12,668,12,66,1948,n/a,0.010,0.89,Pluies
+Tributary,Run22_CL2,This study (field work in 2022),8.34,441,691,619,2411,38,554,121,118,3879,n/a,0.080,0.73,Cilaos
+Tributary,Run22_CL3,This study (field work in 2022),8.35,108,252,133,357,39,306,14,19,998,n/a,0.060,-0.2,Cilaos
+Tributary,Run22_CL4,This study (field work in 2022),8.82,313,685,367,1273,32,400,72,30,3136,n/a,0.010,1.07,Cilaos
+Tributary,Run22_CL5,This study (field work in 2022),9.45,292,513,388,1320,45,494,145,145,2154,n/a,0.090,1.27,Cilaos
+Tributary,13034,This study (office de l’eau Réunion),n/a,102,180,246,278,8,345,18,79,984,n/a,n/a,n/a,n/a
+Tributary,14286,This study (office de l’eau Réunion),8.40,111,257,223,282,23,354,13,56,1136,n/a,n/a,-0.09,Mafate
+Tributary,14287,This study (office de l’eau Réunion),n/a,111,206,181,389,15,394,n/a,51,1115,n/a,n/a,n/a,Pluies
+Tributary,14362,This study (office de l’eau Réunion),7.90,110,217,264,217,15,377,11,99,1062,n/a,n/a,-0.67,NA
+Tributary,14375,This study (office de l’eau Réunion),8.30,91,186,157,240,22,428,n/a,47,883,n/a,n/a,-0.42,Pluies
+Tributary,14377,This study (office de l’eau Réunion),n/a,101,185,158,370,21,452,n/a,43,984,n/a,n/a,n/a,Pluies
+Tributary,17055,This study (office de l’eau Réunion),8.80,194,354,218,969,36,390,31,60,1701,n/a,n/a,0.56,Mafate
+Tributary,18010,This study (office de l’eau Réunion),n/a,100,200,183,244,41,377,50,34,902,n/a,n/a,n/a,Salazie
+Tributary,18121,This study (office de l’eau Réunion),8.00,293,685,363,929,87,527,391,44,2274,n/a,n/a,0.2,Cilaos
+Tributary,21018,This study (office de l’eau Réunion),8.30,108,203,150,456,20,391,20,63,1033,n/a,n/a,-0.32,Pluies
+Tributary,21082,This study (office de l’eau Réunion),7.80,52,80,110,140,8,198,n/a,94,410,n/a,n/a,-1.59,NA
+Tributary,21083,This study (office de l’eau Réunion),7.70,48,89,71,165,12,157,n/a,90,399,n/a,n/a,-1.65,NA
+Tributary,22079,This study (office de l’eau Réunion),7.80,68,135,113,201,23,449,18,74,650,n/a,n/a,-1.17,NA
+Tributary,22144,This study (office de l’eau Réunion),7.60,54,96,95,183,16,230,22,130,421,n/a,n/a,-1.7,NA
+Tributary,23060,This study (office de l’eau Réunion),8.40,170,364,267,483,39,398,54,90,1485,n/a,n/a,0.16,Salazie
+Tributary,23063,This study (office de l’eau Réunion),7.50,69,108,157,178,13,225,14,132,547,n/a,n/a,-1.64,n/a
+Tributary,25026,This study (office de l’eau Réunion),8.60,322,695,657,842,68,453,65,40,3235,n/a,n/a,0.9,Salazie
+Tributary,25027,This study (office de l’eau Réunion),n/a,273,600,404,783,56,397,179,45,2180,n/a,n/a,n/a,Salazie
+Tributary,25031,This study (office de l’eau Réunion),8.50,226,528,316,699,41,419,123,67,1975,n/a,n/a,0.51,Salazie
+Tributary,25032,This study (office de l’eau Réunion),8.50,238,497,447,701,62,443,60,74,2334,n/a,n/a,0.55,Salazie
+Tributary,25066,This study (office de l’eau Réunion),7.50,253,500,500,826,77,362,44,62,2393,n/a,n/a,-0.4,Salazie
+Tributary,25800,This study (office de l’eau Réunion),n/a,n/a,66,44,120,19,340,n/a,51,283,n/a,n/a,n/a,n/a
+Tributary,25803,This study (office de l’eau Réunion),7.20,40,107,115,180,39,475,n/a,30,631,n/a,n/a,-1.88,Marsouins
+Tributary,25804,This study (office de l’eau Réunion),7.20,61,141,213,221,38,528,10,32,954,n/a,n/a,-1.59,Marsouins
+Tributary,25805,This study (office de l’eau Réunion),8.10,51,115,149,191,36,435,n/a,35,716,n/a,n/a,-0.91,Marsouins
+Tributary,26008,This study (office de l’eau Réunion),7.50,33,70,60,111,8,197,16,66,293,n/a,n/a,-2.08,n/a
+Tributary,26075,This study (office de l’eau Réunion),7.00,24,56,46,138,11,225,18,74,240,n/a,n/a,-2.76,n/a
+Tributary,26083,This study (office de l’eau Réunion),7.60,34,56,105,78,22,185,10,71,322,n/a,n/a,-2.04,Marsouins
+Tributary,26801,This study (office de l’eau Réunion),7.50,31,80,69,117,8,240,12,57,366,n/a,n/a,-1.93,n/a
+Tributary,27104,This study (office de l’eau Réunion),7.80,57,98,130,151,11,208,15,106,485,n/a,n/a,-1.43,n/a
+Tributary,27107,This study (office de l’eau Réunion),7.60,73,138,149,196,25,323,18,70,688,n/a,n/a,-1.34,Marsouins
+Tributary,34113,This study (office de l’eau Réunion),8.40,266,482,393,1037,79,480,247,67,2083,n/a,n/a,0.41,Cilaos
+Tributary,38147,This study (office de l’eau Réunion),8.40,145,305,216,451,37,388,82,81,1192,n/a,n/a,0,n/a
+Tributary,41012,This study (office de l’eau Réunion),n/a,81,163,121,191,49,590,n/a,56,754,n/a,n/a,n/a,n/a
+Tributary,41030,This study (office de l’eau Réunion),8.10,83,175,143,223,36,389,18,68,751,n/a,n/a,-0.71,n/a
+Tributary,42002,This study (office de l’eau Réunion),n/a,98,235,171,161,21,475,n/a,54,984,n/a,n/a,n/a,n/a
+Tributary,46078,This study (office de l’eau Réunion),7.80,80,99,119,366,68,639,26,55,733,n/a,n/a,-1.26,Langevin
+Tributary,46138,This study (office de l’eau Réunion),n/a,93,98,129,411,83,828,31,48,754,n/a,n/a,n/a,Langevin
+Tributary,95-DRl Riviere Langevin,"Louvat and Allègre., (1997)",8.00,n/a,108,136,425,78,614,28,40,861,0.332,0.032,-0.96,n/a
+Tributary,95-DR2 Anse des Cascades,"Louvat and Allègre., (1997)",8.10,n/a,215,213,392,24,402,10,231,963,0.107,0.003,-0.52,n/a
+Tributary,95-DR3 Riviere de L’Est @ outlet,"Louvat and Allègre., (1997)",7.90,n/a,107,131,239,39,276,11,71,626,0.089,0.009,-1.19,Est
+Tributary,95-DR4 Riviére des  Marsouins,"Louvat and Allègre., (1997)",8.00,n/a,145,155,241,30,340,6,51,768,n/a,0.038,-0.88,Marsouins
+Tributary,95-DR5 ,"Louvat and Allègre., (1997)",8.50,n/a,704,461,936,64,399,328,31,2675,0.907,0.143,0.75,Salazie
+Tributary,95-DR6,"Louvat and Allègre., (1997)",8.50,n/a,419,329,637,49,418,84,70,1876,0.698,0.108,0.4,Salazie
+Tributary,95-DR7,"Louvat and Allègre., (1997)",8.50,n/a,714,446,1939,77,529,661,101,2816,1.454,0.237,0.77,Cilaos
+Tributary,95-DR8,"Louvat and Allègre., (1997)",8.40,n/a,1883,915,1597,126,361,2126,33,3561,0.94,0.426,1.14,Cilaos
+Tributary,95-DR9,"Louvat and Allègre., (1997)",8.50,n/a,499,476,1358,100,572,306,58,2625,2.062,0.044,0.6,Cilaos
+Tributary,95-DR10,"Louvat and Allègre., (1997)",8.00,n/a,265,198,357,39,425,56,75,1101,0.209,0.009,-0.48,Cilaos
+Tributary,95-DR11,"Louvat and Allègre., (1997)",8.30,n/a,277,156,919,40,402,36,46,1617,0.433,0.02,-0.02,Mafate
+Tributary,95-DRI2,"Louvat and Allègre., (1997)",8.20,n/a,288,270,372,28,526,9,62,1391,0.206,0.001,-0.16,Mafate
+Tributary,95-DR13,"Louvat and Allègre., (1997)",8.60,n/a,323,209,916,38,476,34,59,1795,0.573,0.017,0.37,Mafate
+Tributary,93—Riviere Fleurs Jaunes @ pont,"Louvat and Allègre., (1997)",8.80,n/a,592,388,842,58,509,133,39,2430,0.373,0.145,0.9,Salazie
+Tributary,94-Riviere du Mât,"Louvat and Allègre., (1997)",8.20,n/a,269,198,439,56,372,30,24,1380,n/a,0.32,-0.19,Salazie
+Tributary,93-Riviere du Mât,"Louvat and Allègre., (1997)",8.10,n/a,231,218,517,79,437,28,21,1600,0.519,0.356,-0.29,Salazie
+Tributary,94-Ravine Bachelier,"Louvat and Allègre., (1997)",8.20,n/a,287,217,303,35,329,22,31,1300,n/a,0.303,-0.18,Salazie
+Tributary,93-Ravine Bachelier,"Louvat and Allègre., (1997)",8.30,n/a,402,387,528,57,383,38,25,2060,0.242,0.419,0.23,Salazie
+Tributary,93-Voile de la Mariée,"Louvat and Allègre., (1997)",7.30,n/a,133,78,211,35,452,n/a,38,600,0.075,0.043,-1.71,Salazie
+Tributary,"
+93-Petit  Bras de Cilaos","Louvat and Allègre., (1997)",8.50,n/a,285,273,1113,26,580,28,101,2030,0.891,0.05,n/a,Cilaos
+Tributary,93-Bras  d’Eustache,"Louvat and Allègre., (1997)",8.30,n/a,225,70,954,10,480,41,50,1540,0.828,0.03,-0.12,Cilaos
+Tributary,93-Ravine  Pissa,"Louvat and Allègre., (1997)",8.20,n/a,226,118,270,31,257,36,10,960,n/a,0.07,-0.41,Cilaos
+Tributary,94-Bras  des  Calumets,"Louvat and Allègre., (1997)",8.40,n/a,164,90,692,23,506,12,46,1160,n/a,0.01,-0.27,Cilaos
+Tributary,93-Bras  des  Caluinets,"Louvat and Allègre., (1997)",8.80,n/a,134,64,879,14,510,22,50,1020,0.387,0.037,-0.04,Cilaos
+Tributary,94-Fontaine  du  Bloc,"Louvat and Allègre., (1997)",8.10,n/a,620,172,679,25,363,284,34,1650,n/a,0.021,0.13,Cilaos
+Tributary,93-Fontaine  du  Bloc,"Louvat and Allègre., (1997)",7.80,n/a,588,157,679,20,373,310,11,1630,0.189,0.041,-0.19,Cilaos
+Tributary,94-Bras  Rouge  near  th. spr.,"Louvat and Allègre., (1997)",8.00,n/a,1293,713,1051,58,355,1216,75,2960,n/a,0.594,0.55,Cilaos
+Tributary,93-Bras  Rouge,"Louvat and Allègre., (1997)",8.00,n/a,1389,716,1227,54,377,1240,70,3440,1.596,0.713,0.64,Cilaos
+Tributary,94-Bras  Benjouin @ Cilaos,"Louvat and Allègre., (1997)",8.00,n/a,272,108,396,36,359,52,28,1050,n/a,0.028,-0.49,Cilaos
+Tributary,93-Bras  Bémale,"Louvat and Allègre., (1997)",8.10,n/a,177,95,331,24,355,9,35,880,0.036,0.014,-0.64,Cilaos
+Tributary,94-Bras  de Ste Suzanne,"Louvat and Allègre., (1997)",7.40,n/a,63,44,87,27,182,4,29,1800,n/a,n/a,-1.48,Bras de Plaine basin
+Tributary,93-Bras  de Ste Suzanne,"Louvat and Allègre., (1997)",7.40,n/a,93,73,153,36,392,22,37,460,0.147,n/a,-1.87,Bras de Plaine basin
+Tributary,93-Bras  des  Hirondelles,"Louvat and Allègre., (1997)",7.70,n/a,138,84,158,26,359,n/a,37,570,0.129,n/a,-1.32,Bras de Plaine basin
+Tributary,93-Source du Plateau de Bine,"Louvat and Allègre., (1997)",7.70,n/a,136,83,149,25,387,15,42,560,0.125,n/a,-1.33,Bras de Plaine basin
+Tributary,94-Anse  des  Cascades,"Louvat and Allègre., (1997)",8.00,n/a,176,192,325,22,398,4,94,870,n/a,n/a,-0.75,Bras de Plaine basin
+Tributary,93-Anse  des  Cascades,"Louvat and Allègre., (1997)",8.00,n/a,202,184,337,25,453,14,211,830,0.807,n/a,-0.71,Bras de Plaine basin
+Tributary,94-Ravine des 7 Bras,"Louvat and Allègre., (1997)",7.00,n/a,189,244,531,118,1064,34,85,1460,n/a,0.102,-1.5,Langevin
+Tributary,93-Ravine des 7 Bras,"Louvat and Allègre., (1997)",8.00,n/a,177,188,395,95,784,33,57,1150,0.774,0.110,-0.63,Langevin
+Tributary,93-Bras des Chevrettes,"Louvat and Allègre., (1997)",7.00,n/a,129,117,145,15,275,16,106,500,0.191,0.005,-2.1,Langevin
+Tributary,94-Source Canal,"Louvat and Allègre., (1997)",6.90,n/a,243,249,241,31,342,17,129,1150,n/a,n/a,-1.59,Langevin
+Tributary,93-Source Canal,"Louvat and Allègre., (1997)",7.00,n/a,207,179,188,27,397,29,121,820,0.246,n/a,-1.69,Langevin
+Tributary,94-Source Repiquet,"Louvat and Allègre., (1997)",7.30,n/a,52,38,142,45,437,13,58,310,n/a,n/a,-2.38,Langevin
+Tributary,93-Source Repiquet,"Louvat and Allègre., (1997)",6.50,n/a,50,35,132,48,453,24,84,250,0.254,0.002,-3.29,Langevin
+Tributary,94-Bras de Mahavel,"Louvat and Allègre., (1997)",7.90,n/a,93,116,226,61,463,31,41,610,n/a,n/a,-1.26,Remparts
+Tributary,93-Bras de Mahavel,"Louvat and Allègre., (1997)",7.60,n/a,93,88,279,58,574,40,41,520,0.261,n/a,-1.62,Remparts
+Tributary,94-Bras de Dimitile,"Louvat and Allègre., (1997)",7.70,n/a,95,108,216,56,550,22,66,570,n/a,n/a,-1.48,Remparts
+Tributary,93-Bras de Dimitile,"Louvat and Allègre., (1997)",6.60,n/a,91,88,207,56,611,25,73,540,0.482,n/a,-2.61,Remparts
+Tributary,94-Les 3 Sources,"Louvat and Allègre., (1997)",7.90,n/a,233,243,344,45,571,22,222,990,n/a,n/a,-0.67,Remparts
+Tributary,93-Les 3 Sources,"Louvat and Allègre., (1997)",n/a,n/a,265,241,350,46,649,25,252,1000,0.877,n/a,n/a,Remparts
+Tributary,94-Bras Caron,"Louvat and Allègre., (1997)",7.00,n/a,109,128,172,41,398,17,35,630,n/a,n/a,-2.07,Remparts
+Tributary,93-Bras Caron,"Louvat and Allègre., (1997)",7.00,n/a,121,125,176,43,425,30,45,670,0.314,0.001,-2,Remparts
+Tributary,94-Source d’Éboulis Rouges,"Louvat and Allègre., (1997)",8.30,n/a,71,86,147,43,398,12,25,430,n/a,n/a,-1.13,Remparts
+Tributary,93-Source d’Éboulis Rouges,"Louvat and Allègre., (1997)",7.50,n/a,75,83,147,46,499,32,33,470,0.220,n/a,-1.86,Remparts
